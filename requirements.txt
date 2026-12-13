@@ -1,0 +1,13 @@
+langchain
+langchain_chroma
+langchain_classic
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+numpy
+openai
+pinecone
+pypdf
+python-dotenv
+streamlit
